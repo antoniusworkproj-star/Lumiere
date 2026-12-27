@@ -1,0 +1,11 @@
+keluar/Lumiere.app/Contents/Info.plist: OK
+keluar/Lumiere.app: replacing existing signature
+created: /Users/runner/work/Lumiere/Lumiere/keluar/Lumiere-0.1.0.dmg
+total 1888
+drwxr-xr-x   6 runner  staff     192 Dec 27 14:52 .
+drwxr-xr-x  13 runner  staff     416 Dec 27 14:51 ..
+drwxr-xr-x   5 runner  staff     160 Dec 27 14:52 dmg
+-rw-r--r--@  1 runner  staff  962925 Dec 27 14:52 Lumiere-0.1.0.dmg
+drwxr-xr-x   3 runner  staff      96 Dec 27 14:51 Lumiere.app
+drwxr-xr-x   5 runner  staff     160 Dec 27 14:52 tmp
+Architectures in the fat file: keluar/Lumiere.app/Contents/MacOS/Lumiere are: x86_64 arm64 
